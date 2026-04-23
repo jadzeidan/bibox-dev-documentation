@@ -1,0 +1,5 @@
+book/
+.tools/
+repos/
+Thumbs.db
+.DS_Store

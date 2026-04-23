@@ -1,0 +1,14 @@
+.mermaid {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.source-links {
+  font-size: 0.95rem;
+}
+
+.warning {
+  border-left: 0.25rem solid #c2410c;
+  padding-left: 1rem;
+}
+

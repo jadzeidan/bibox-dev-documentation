@@ -1,0 +1,23 @@
+[book]
+title = "BitBox Developer Documentation"
+authors = ["OpenAI Codex"]
+language = "en"
+src = "src"
+description = "Code-derived developer documentation for the BitBoxSwiss firmware, app, libraries, bridge, and recovery tooling."
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+site-url = "/bibox-dev-documentation/"
+git-repository-url = "https://github.com/BitBoxSwiss"
+additional-js = ["theme/mermaid-init.js"]
+additional-css = ["theme/custom.css"]
+smart-punctuation = true
+
+[output.html.fold]
+enable = true
+level = 1
+
+[output.html.search]
+limit-results = 30
+use-boolean-and = true
